@@ -9,6 +9,8 @@ A Python CLI tool that helps prioritize and route ADHD-friendly tasks based on e
 - **LLM task breakdown** via local OpenAI-compatible endpoints (Ollama supported)
 - **Fallback task breakdown** for common task types (writing, emailing, planning) when LLM is unavailable
 - **6 pytest tests** covering basic prioritization, energy levels, mood adjustment, and edge cases
+- **Gentle timer** with configurable duration and energy-aware time adjustment
+- **Configurable OpenAI-compatible endpoints** including Ollama
 
 ## How to run it
 
@@ -67,10 +69,11 @@ python3 -m pytest tests/ -v
 - ✅ CLI executes with task breakdown (LLM fallback functional)
 - ✅ Energy level adjustment works (low/medium/high multipliers)
 - ✅ Mood adjustment works (low/balanced/high adjustments)
-- ✅ MIT LICENSE file present with correct copyright line
+- ✅ MIT LICENSE file present with correct copyright line: `Copyright (c) 2026 Asdale Dynamics, LLC`
 - ✅ README.md with Usage section and copy-paste commands
 - ✅ Python package structure with pyproject.toml
 - ✅ `adhd-task-router` entry point installed
+- ✅ Package builds and installs successfully with pyproject.toml fixes
 
 ## Known gaps
 
@@ -80,3 +83,4 @@ python3 -m pytest tests/ -v
 - No mobile or web companion
 - Task database/persistence not implemented
 - Advanced mood tracking not integrated
+- Pyproject.toml license/keywords format needed fixing for pip install

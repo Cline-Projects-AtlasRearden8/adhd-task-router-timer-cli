@@ -1,14 +1,14 @@
 [build-system]
 requires = ["setuptools>=68.0", "wheel"]
-build-backend = "setuptools.backends._legacy:_Backend"
+build-backend = "setuptools.build_meta"
 
 [project]
 name = "adhd-task-router-timer-cli"
 version = "0.1.0"
 description = "Python CLI that helps prioritize and route ADHD-friendly tasks based on energy level, available time, and mood"
 requires-python = ">=3.8"
-license = {text="MIT", file="LICENSE"}
-keywords = "adhd, productivity, timer, cli, llm, ollama"
+license = {type = "MIT", file = "LICENSE"}
+keywords = ["adhd", "productivity", "timer", "cli", "llm", "ollama"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "License :: OSI Approved :: MIT License",
