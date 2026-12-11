@@ -1,0 +1,2 @@
+[console_scripts]
+adhd-task-router = adhd_task_router.cli:main
